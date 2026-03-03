@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office" lang="Fr">
+	<head>
+        <title>EDF</title>
+        <!--[if !mso]><!-- -->
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <!--<![endif]-->
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="robots" content="noindex">
+        <style type="text/css">
+            #outlook a {
+                padding: 0
+            }
+            body {
+                margin: 0;
+                padding: 0;
+                -webkit-text-size-adjust: 100%;
+                -ms-text-size-adjust: 100%
+            }
+            table,
+            td {
+                border-collapse: collapse;
+                mso-table-lspace: 0pt;
+                mso-table-rspace: 0pt
+            }
+            img {
+                border: 0;
+                height: auto;
+                line-height: 100%;
+                outline: none;
+                text-decoration: none;
+                -ms-interpolation-mode: bicubic
+            }
+            p {
+                display: block;
+                margin: 13px 0
+            }
+            a[x-apple-data-detectors] {
+                color: inherit !important;
+                text-decoration: none !important;
+                font-size: inherit !important;
+                font-family: inherit !important;
+                font-weight: inherit !important;
+                line-height: inherit !important;
+            }
+            u+#body .link a {
+                color: inherit !important;
+                text-decoration: none !important;
+                font-size: inherit !important;
+                font-family: inherit !important;
+                font-weight: inherit !important;
+                line-height: inherit !important;
+            }
+            #MessageViewBody .link a {
+                color: inherit !important;
+                text-decoration: none !important;
+                font-size: inherit !important;
+                font-family: inherit !important;
+                font-weight: inherit !important;
+                line-height: inherit !important;
+            }
+        </style>
+        <!--[if mso]> <xml> <o:OfficeDocumentSettings> <o:AllowPNG/> <o:PixelsPerInch>96</o:PixelsPerInch> </o:OfficeDocumentSettings> </xml> <![endif]-->
+        <!--[if lte mso 11]><style type="text/css">.outlook-group-fix{width:100% !important}</style><![endif]-->
+        <style type="text/css">
+            @media only screen and (min-width:640px) {
+                .mj-column-per-100 {
+                    width: 100% !important;
+                    max-width: 100%
+                }
+                .mj-column-px-150 {
+                    width: 150px !important;
+                    max-width: 150px
+                }
+                .mj-column-px-640 {
+                    width: 640px !important;
+                    max-width: 640px
+                }
+                .mj-column-px-580 {
+                    width: 580px !important;
+                    max-width: 580px
+                }
+                .mj-column-px-530 {
+                    width: 530px !important;
+                    max-width: 530px
+                }
+                .mj-column-px-50 {
+                    width: 50px !important;
+                    max-width: 50px
+                }
+                .mj-column-px-25 {
+                    width: 25px !important;
+                    max-width: 25px
+                }
+                .mj-column-px-270 {
+                    width: 270px !important;
+                    max-width: 270px
+                }
+                .font20px {
+                    font-size: 20px !important;
+                    line-height: 24px !important;
+                }
+                .font25px {
+                    font-size: 25px !important;
+                    line-height: 28px !important;
+                }
+                .desktopOff {
+                    display: none !important;
+                    width: 0 !important;
+                    visibility: hidden !important;
+                    overflow: hidden !important;
+                    mso-hide: all !important
+                }
+                .paddingTopBottom16px {
+                    padding-top: 16px !important;
+                    padding-bottom: 16px !important;
+                }
+                .textLeft{text-align:left !important;}
+            }
+        </style>
+        <style type="text/css">
+            @media only screen and (max-width:640px) {
+                table.full-width-mobile {
+                    width: 100% !important
+                }
+                td.full-width-mobile {
+                    width: auto !important
+                }
+            }
+        </style>
+        <style type="text/css">
+            .mobileon {
+                display: none !important;
+                width: 0 !important;
+                visibility: hidden !important;
+                overflow: hidden !important;
+                mso-hide: all !important
+            }
+            @media screen and (max-width: 640px) {
+                .mobileoff {
+                    display: none !important;
+                    width: 0 !important;
+                    visibility: hidden !important
+                }
+                .mobileon {
+                    display: block !important;
+                    width: 100% !important;
+                    visibility: visible !important;
+                    overflow: visible !important
+                }
+                .table_scale {
+                    width: 100% !important
+                }
+                .table_scale_full {
+                    width: 100% !important
+                }
+            }
+            @media only screen and (max-width: 580px) {
+                table.centermobile,
+                td.centermobile {
+                    margin: 0 auto !important;
+                    float: none !important;
+                    width: 320px !important;
+                    display: block !important;
+                }
+            }
+            .arial {
+                font-family: Arial, Helvetica, Sans-serif;
+            }
+        </style>
+        
+        <!--[if gte mso 9]><style>
+        .font20px{font-size:20px !important;line-height:24px !important;}
+        .font25px{font-size:25px !important;line-height:28px !important;}
+        .textLeft{text-align:left !important;}
+        sup{line-height: 0 !important; font-size: 70% !important; vertical-align: top !important;mso-text-raise:40% !important;}
+        </style><![endif]-->
+    </head>
+
+    <body id="body" style="background-color:#efefef;">
+        <div style="background-color:#efefef;">
+            <!--[if mso | IE]><table align="center" border="0" cellpadding="0" cellspacing="0" class="mobileoff-outlook" style="width:640px;" width="640" ><tr><td style="line-height:0px;font-size:0px;mso-line-height-rule:exactly;"> <![endif]-->
+            <div style="background:#ffffff;background-color:#ffffff;margin:0px auto;max-width:640px;">
+                <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="background:#ffffff;background-color:#ffffff;width:100%;">
+                    <tbody>
+                        <tr>
+                            <td style="direction:ltr;font-size:0px;padding:10px 20px;text-align:center;">
+                                <!--[if mso | IE]><table role="presentation" border="0" cellpadding="0" cellspacing="0"><tr><td class="" style="vertical-align:top;width:600px;" > <![endif]-->
+                                <div class="mj-column-per-100 outlook-group-fix" style="font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;">
+                                    <table border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%">
+                                        <tbody>
+                                            <tr>
+                                                <td style="vertical-align:top;padding:0;">
+                                                    <table border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%">
+                                                        <tr>
+                                                            <td align="center" style="font-size:0px;padding:4px 0px 10px 0px;word-break:break-word;">
+                                                                <div style="font-family:Arial, Helvetica, Sans-serif;font-size:11px;line-height:14px;text-align:center;color:#000000;">Si vous ne visualisez pas ce message, <a href="${form('${campaign.name}',{'usedb':true})}" name="PageMiroir" style="color:#0d5eb8;text-decoration:underline;font-weight:bold;" target="_blank" xt="SPCLICKTOVIEW">suivez ce lien</a>.</div>
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                                <!--[if mso | IE]></td></tr></table> <![endif]-->
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <!--[if mso | IE]></td></tr></table> <![endif]-->
+
+            <!--[if mso | IE]><table align="center" border="0" cellpadding="0" cellspacing="0" class="" style="width:640px;" width="640" ><tr><td style="line-height:0px;font-size:0px;mso-line-height-rule:exactly;"> <![endif]-->
+            <div style="margin:0px auto;max-width:640px;background:#ffffff;background-color:#ffffff;">
+                <table align="center" border="0" cellpadding="0" cellspacing="0" class="white_bg gmail_light_gradient" role="presentation" style="width:100%;background:#ffffff;background-color:#ffffff;">
+                    <tbody>
+                        <tr>
+                        </tr>
+                        <!--[if !mso]><!-->
+                        <tr>
+                            <td>
+                            <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%">
+                                <tbody>
+                                    <tr>
+                                        <td class="desktopOff">
+                                        <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width:auto;margin:0 auto;">
+                                            <tbody>
+                                                <tr>
+                                                    <td style="padding:0 20px 20px 20px;">
+                                                    <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width:auto;margin:0 auto;">
+                                                        <tbody>
+                                                            <tr>
+                                                                <td style="width:100px;"><img alt="EDF" class="light_logo" contentid="44fd5397-18b5d05ebc0-0310566f5c908adfce8bff30120fa182" height="auto" name="images_logo_light.jpg" spname="images_logo_light.jpg" src="images/logo.png" style="border:0;display:block;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;" width="100" xt="SPIMAGE" /> <!--[if !mso]><!--> <img alt="EDF" class="dark_logo" contentid="44fd5397-18b5d05ebae-0310566f5c908adfce8bff30120fa182" height="auto" name="images_logo_dark.png" spname="images_logo_dark.png" src="images/logo_dark.png" style="border:0;display:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;" width="100" xt="SPIMAGE" /> <!--<![endif]--></td>
+                                                            </tr>
+                                                        </tbody>
+                                                    </table>
+                                                    </td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+
+                                        <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width:100%;">
+                                            <tbody>
+                                                <tr>
+                                                    <td style="width:100%;background-color:#2856c1;vertical-align:top;" valign="top"><img alt="ombre" contentid="44fd5397-18b5d089d12-0310566f5c908adfce8bff30120fa182" height="auto" name="images_shadow_m.png" spname="images_shadow_m.png" src="images/shadow.png" style="border:0;display:block;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;" width="100%" xt="SPIMAGE" /></td>
+                                                    <td class="picto_0e89ff" style="background-color:#0e89ff;vertical-align:top;" valign="top">
+                                                    <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" width="30">
+                                                        <tbody>
+                                                            <tr>
+                                                                <td><img alt="ombre" contentid="44fd5397-18b5d089d1e-0310566f5c908adfce8bff30120fa182" height="auto" name="images_shadow_m_picto.png" spname="images_shadow_m_picto.png" src="images/shadow_picto.png" style="border:0;display:block;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;" width="100%" xt="SPIMAGE" /></td>
+                                                            </tr>
+                                                        </tbody>
+                                                    </table>
+                                                    </td>
+                                                    <td class="picto_ffffff" style="background-color:#ffffff;vertical-align:top;" valign="top">
+                                                    <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" width="30">
+                                                        <tbody>
+                                                            <tr>
+                                                                <td><img alt="ombre" contentid="44fd5397-18b5d089d1e-0310566f5c908adfce8bff30120fa182" height="auto" name="images_shadow_m_picto.png" spname="images_shadow_m_picto.png" src="images/shadow_picto.png" style="border:0;display:block;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;" width="100%" xt="SPIMAGE" /></td>
+                                                            </tr>
+                                                        </tbody>
+                                                    </table>
+                                                    </td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                            </td>
+                        </tr>
+                        <!--<![endif]-->
+                        <tr>
+                            <td>
+                            <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%">
+                                <tbody>
+                                    <tr>
+                                        <td class="mobileoff" style="vertical-align:middle;" valign="middle"><!--[if mso | IE]><table border="0" cellpadding="0" cellspacing="0" role="presentation" style="width:150px;" width="150"><![endif]--><!--[if !mso]><!-->
+                                        <table align="center" border="0" cellpadding="0" cellspacing="0" class="mj-column-px-150" role="presentation"><!--<![endif]-->
+                                            <tbody>
+                                                <tr>
+                                                    <td>
+                                                    <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width:auto;margin:0 auto;">
+                                                        <tbody>
+                                                            <tr>
+                                                                <td style="width:100px;"><img alt="EDF" class="light_logo" contentid="44fd5397-18b5d05ebc0-0310566f5c908adfce8bff30120fa182" height="auto" name="images_logo_light.jpg" spname="images_logo_light.jpg" src="images/logo.png" style="border:0;display:block;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;" width="100" xt="SPIMAGE" /> <!--[if !mso]><!--> <img alt="EDF" class="dark_logo" contentid="44fd5397-18b5d05ebae-0310566f5c908adfce8bff30120fa182" height="auto" name="images_logo_dark.png" spname="images_logo_dark.png" src="images/logo_dark.png" style="border:0;display:none;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;" width="100" xt="SPIMAGE" /> <!--<![endif]--></td>
+                                                            </tr>
+                                                        </tbody>
+                                                    </table>
+                                                    </td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                        </td>
+                                        <td style="vertical-align:top;background-color:#1057c8;" valign="top" width="100%">
+                                        <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%">
+                                            <tbody>
+                                                <tr><!--[if mso | IE]><td style="vertical-align:middle;width:100%;" valign="middle"><![endif]--><!--[if !mso]><!-->
+                                                    <td style="vertical-align:middle;width:100%" valign="middle" width="100%"><!--<![endif]-->
+                                                    <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="" width="100%">
+                                                        <tbody>
+                                                            <tr>
+                                                                <td align="left" style="font-size:0px;padding:6px 15px;word-break:break-word;">
+                                                                <div class="font20px" style="font-family:Arial,Helvetica,Sans-serif;font-size:14px;line-height:18px;text-align:left;color:#ffffff;font-weight:bold;">
+                                                                <div class="font20px arial" style="color:#ffffff;">Vous déménagez bientôt&nbsp;?</div>
+                                                                </div>
+                                                                </td>
+                                                            </tr>
+                                                        </tbody>
+                                                    </table>
+                                                    </td>
+                                                    <td style="vertical-align:top;" valign="top">
+                                                    <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%">
+                                                        <tbody>
+                                                            <tr>
+                                                                <td>
+                                                                <table align="right" border="0" cellpadding="0" cellspacing="0" class="mj-column-px-80" role="presentation" style="float:right;" width="60">
+                                                                    <tbody>
+                                                                        <tr>
+                                                                            <td><img alt="EDF" contentid="44fd5397-18b5d1701c4-0310566f5c908adfce8bff30120fa182" height="80" name="Picto_14.png" spname="Picto_14.png" src="/contentlibrary/prsp_rec_citya/images/Header_picto.png" style="border:0;display:block;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;" title="EDF" width="80" xt="SPIMAGE" /></td>
+                                                                        </tr>
+                                                                    </tbody>
+                                                                </table>
+                                                                </td>
+                                                            </tr>
+                                                        </tbody>
+                                                    </table>
+                                                    </td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <!--[if mso | IE]></td></tr></table> <![endif]--><!--[if mso | IE]><table align="center" border="0" cellpadding="0" cellspacing="0" class="" style="width:600px;" width="640" ><tr><td style="line-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
+
+            <div style="Margin:0px auto;max-width:640px;">
+            <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width:100%;">
+                <tbody>
+                    <tr>
+                        <td style="direction:ltr;font-size:0px;padding:0px;text-align:center;vertical-align:top;"><!--[if mso | IE]><table role="presentation" border="0" cellpadding="0" cellspacing="0"><tr><td class="" style="vertical-align:top;width:640px;" ><![endif]-->
+                        <div class="mj-column-per-100 outlook-group-fix" style="font-size:13px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;">
+                        <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="vertical-align:top;" width="100%">
+                            <tbody>
+                                <tr>
+                                    <td style="width:640px;"><img alt="Bilan personnalisé" contentid="44fd5397-18b5d089d2e-0310566f5c908adfce8bff30120fa182" height="310" name="Image_Headers_demenagement.png" spname="Image_Headers_demenagement.png" src="images/banner_ope.png" style="border:0;display:block;outline:none;text-decoration:none;height:auto;width:100%;" title="Bilan personnalisé" width="640" xt="SPIMAGE" /></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        </div>
+                        <!--[if mso | IE]></td></tr></table><![endif]--></td>
+                    </tr>
+                </tbody>
+            </table>
+            </div>
+            
+          <!--[if mso | IE]> <table align="center" border="0" cellpadding="0" cellspacing="0" class="" style="width:640px;" width="640" > <tr> <td style="line-height:0px;font-size:0px;mso-line-height-rule:exactly;"> <![endif]-->
+    <div style="background:#ffffff;background-color:#ffffff;margin:0px auto;max-width:640px;">
+      <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width:100%;"
+        style="background:#ffffff;background-color:#ffffff;width:100%;">
+        <tr>
+          <td style="direction:ltr;font-size:0px;padding:0px 0;text-align:center;">
+            <!--[if mso | IE]> <table role="presentation" border="0" cellpadding="0" cellspacing="0"> <tr> <td class="" style="vertical-align:top;width:640px;" > <![endif]-->
+            <div class="mj-column-per-100 outlook-group-fix"
+              style="font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;">
+              <table border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%">
+                <tr>
+                  <td style="vertical-align:top;padding:0px;font-size:12px;">
+                    <table border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%">
+                      <tr>
+                        <td align="center" style="font-size:5px;">
+
+                          <#include "cms://contentlibrary/commun/bandeau/bandeau_promo_prospect.htm">
+
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+              </table>
+            </div>
+            <!--[if mso | IE]> </td> </tr> </table> <![endif]-->
+          </td>
+        </tr>
+      </table>
+    </div>
+    <!--[if mso | IE]> </td> </tr> </table> <![endif]-->     
+            
+            <!--[if mso | IE]></td></tr></table> <![endif]--><!--[if mso | IE]><table align="center" border="0" cellpadding="0" cellspacing="0" class="" style="width:640px;" width="640" ><tr><td style="line-height:0px;font-size:0px;mso-line-height-rule:exactly;"> <![endif]-->            
+            <div style="margin:0px auto;max-width:640px;background:#ffffff;background-color:#ffffff;">
+                <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width:100%;background:#ffffff;background-color:#ffffff;">
+                    <tr>
+                        <td style="direction:ltr;font-size:0px;padding:0px 20px;text-align:center;">
+                            <!--[if mso | IE]><table role="presentation" border="0" cellpadding="0" cellspacing="0"><tr><td class="" style="vertical-align:top;width:530px;" > <![endif]-->
+                            <div class="mj-column-px-530 outlook-group-fix" style="font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;">
+                                <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="" width="100%">
+                                    <tr>
+                                        <td align="left" style="font-size:0px;padding:40px 0 0 0;word-break:break-word;">
+                                            <div style="font-family:Arial,Helvetica,Sans-serif;font-size:14px;line-height:18px;text-align:left;color:#000000;"><p>Ref. : &nbsp;TOKEN_|alias="AGENCES_IMMO.IDENTIFIANT_CITYA"|
+</p>
+<#if (AGENCES_IMMO.PDL?? && AGENCES_IMMO.PDL?length == 14 && AGENCES_IMMO.PDL?matches("^[0-9]{14}$", "r"))>N&deg; PDL (elec) :&nbsp;TOKEN_|alias="AGENCES_IMMO.PDL"|</#if><br />
+<#if (AGENCES_IMMO.PCE?? && AGENCES_IMMO.PCE?length == 14 && AGENCES_IMMO.PCE?matches("^[0-9]{14}$", "r"))>N&deg; PCE (gaz) :&nbsp;TOKEN_|alias="AGENCES_IMMO.PCE"|</#if></div>                                          
+                                        </td>
+                                        
+                                    </tr>
+                                    
+                                    <tr>
+                                        <td align="left" style="font-size:0px;padding:20px 0 0 0;word-break:break-word;">
+                                            <div data-content-region-name="Civilite" style="font-family:Arial,Helvetica,Sans-serif;font-size:14px;line-height:18px;text-align:left;color:#000000;">
+                                                Bonjour Madame, Monsieur,
+                                            </div>
+                                        </td>
+                                    </tr>
+                                </table>
+                                <table width="100%" align="center" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                    <tr>
+                                        <td style="vertical-align:top;width:100%;" valign="top">
+                                            <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="" width="100%">
+                                                <tr>
+                                                    <td align="left" style="font-size:0px;padding:18px 10px 0px 0px;word-break:break-word;">
+                                                        <div style="font-family:Arial,Helvetica,Sans-serif;font-size:14px;line-height:18px;text-align:left;color:#000000;">
+                                                            Vous allez bientôt emménager&nbsp;dans votre nouveau logement.
+                                                            <br />
+                                                            <br />
+                                                            Pour avoir de l&rsquo;énergie le jour J et bénéficier d&rsquo;un accompagnement personnalisé pour l&rsquo;ouverture de votre contrat, nous allons vous contacter par téléphone comme convenu avec notre partenaire Citya.
+                                                        </div>
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                        </td>
+                                        <td style="vertical-align:top;" valign="top">
+                                            <table width="64" align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width:64px;">
+                                                <tr>
+                                                    <td style="width:64px;">
+                                                        <img alt="CITYA" height="auto" src="images/logo_citya.png" style="border:0;display:block;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;" width="64" />
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </div>
+                            <!--[if mso | IE]></td><td class="" style="vertical-align:top;width:50px;" > <![endif]-->
+                            <div class="mj-column-px-50 outlook-group-fix" style="font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;">
+                            </div>
+                            <!--[if mso | IE]></td></tr></table> <![endif]-->
+                        </td>
+                    </tr>
+                    <tr>
+                        <td style="direction:ltr;font-size:0px;padding:0px 20px;text-align:center;">
+                            <!--[if mso | IE]><table role="presentation" border="0" cellpadding="0" cellspacing="0"><tr><td class="" style="vertical-align:top;width:530px;" > <![endif]-->
+                            <div class="mj-column-px-530 outlook-group-fix" style="font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;">
+                                <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="" width="100%">
+                                    <tr>
+                                        <td align="left" style="font-size:0px;padding:18px 0 0 0;word-break:break-word;">
+                                            <div style="font-family:Arial,Helvetica,Sans-serif;font-size:14px;line-height:18px;text-align:left;color:#000000;">
+                                                Vous ne souhaitez pas attendre&nbsp;?
+                                                <br />
+                                                <strong class="arial">Nos&nbsp;conseillers sont &agrave; votre disposition pour&nbsp;:</strong>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </div>
+                            <!--[if mso | IE]></td><td class="" style="vertical-align:top;width:50px;" > <![endif]-->
+                            <div class="mj-column-px-50 outlook-group-fix" style="font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;">
+                            </div>
+                            <!--[if mso | IE]></td></tr></table> <![endif]-->
+                        </td>
+                    </tr>
+                </table>
+            </div>
+            <!--[if mso | IE]></td></tr></table> <![endif]-->
+
+            <!--[if mso | IE]><table align="center" border="0" cellpadding="0" cellspacing="0" class="" style="width:640px;" width="640" ><tr><td style="line-height:0px;font-size:0px;mso-line-height-rule:exactly;"> <![endif]-->
+            <div style="margin:0px auto;max-width:640px;background:#ffffff;background-color:#ffffff;">
+                <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width:100%;background:#ffffff;background-color:#ffffff;">
+                    <tr>
+                        <td style="direction:ltr;font-size:0px;padding:24px 20px 0px 20px;text-align:center;">
+                            <!--[if mso | IE]><table role="presentation" border="0" cellpadding="0" cellspacing="0"><tr><td class="" style="vertical-align:top;width:270px;" > <![endif]-->
+                            <div class="mj-column-px-270 outlook-group-fix" style="font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;">
+                                <table width="100%" align="center" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                    <tr>
+                                        <td style="border:1px solid #1057c8;">
+                                            <table width="100%" align="center" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                <tr>
+                                                    <td style="vertical-align:middle;background-color:#1057c8;" valign="middle;">
+                                                        <table width="55" align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width:55px;">
+                                                            <tr>
+                                                                <td>
+                                                                    <img alt="contrat" height="auto" src="images/picto_contrat.png" style="border:0;display:block;outline:none;text-decoration:none;height:auto;width:55px;font-size:13px;" width="55" />
+                                                                </td>
+                                                            </tr>
+                                                        </table>
+                                                    </td>
+                                                    <td style="vertical-align:middle;width:100%;" valign="middle;">
+
+                                                        <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="" width="100%">
+                                                            <tr>
+                                                                <td align="left" style="font-size:0px;padding:6px 10px;word-break:break-word;">
+                                                                    <div style="font-family:Arial,Helvetica,Sans-serif;font-size:14px;line-height:16px;text-align:left;color:#1057c8;">
+                                                                        L&rsquo;ouverture de votre contrat d&rsquo;&eacute;lectricit&eacute; et/ou de&nbsp;gaz.
+                                                                    </div>
+                                                                </td>
+                                                            </tr>
+                                                        </table>
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </div>
+                            <!--[if mso | IE]></td><td class="" style="vertical-align:top;width:25px;" > <![endif]-->
+                            <div class="mj-column-px-25 outlook-group-fix" style="font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;">
+                                <table width="100%" align="center" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                    <tr>
+                                        <td style="height:20px;" height="20"></td>
+                                    </tr>
+                                </table>
+                            </div>
+                            <!--[if mso | IE]></td><td class="" style="vertical-align:top;width:270px;" > <![endif]-->
+                            <div class="mj-column-px-270 outlook-group-fix" style="font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;">
+                                <table width="100%" align="center" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                    <tr>
+                                        <td style="border:1px solid #1057c8;">
+                                            <table width="100%" align="center" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                <tr>
+                                                    <td style="vertical-align:middle;background-color:#1057c8;" valign="middle;">
+                                                        <table width="55" align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width:55px;">
+                                                            <tr>
+                                                                <td>
+                                                                    <img alt="vos questions" height="auto" src="images/picto_questions.png" style="border:0;display:block;outline:none;text-decoration:none;height:auto;width:55px;font-size:13px;" width="55" />
+                                                                </td>
+                                                            </tr>
+                                                        </table>
+                                                    </td>
+                                                    <td style="vertical-align:middle;width:100%;" valign="middle;">
+
+                                                        <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="" width="100%">
+                                                            <tr>
+                                                                <td align="left" style="font-size:0px;padding:6px 10px;word-break:break-word;">
+                                                                    <div style="font-family:Arial,Helvetica,Sans-serif;font-size:14px;line-height:16px;text-align:left;color:#1057c8;">
+                                                                        R&eacute;pondre &agrave; toutes vos questions sur la ligne d&eacute;di&eacute;e.
+                                                                    </div>
+                                                                </td>
+                                                            </tr>
+                                                        </table>
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </div>
+                            <!--[if mso | IE]></td></tr></table> <![endif]-->
+                        </td>
+                        
+                    </tr>
+                    
+                </table>
+               <br>
+                            <!--[if mso | IE]><table align="center" border="0" cellpadding="0" cellspacing="0" class="" style="width:640px;" width="640" ><tr><td style="line-height:0px;font-size:0px;mso-line-height-rule:exactly;"> <![endif]-->
+            <div style="margin:0px auto;max-width:640px;background:#ffffff;background-color:#ffffff;">
+                <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width:100%;background:#ffffff;background-color:#ffffff;">
+                    <tbody>
+                        <tr>
+                            
+                            <td style="direction:ltr;font-size:0px;padding:34px 20px 0px 20px;text-align:center;"><!--[if mso | IE]><table role="presentation" border="0" cellpadding="0" cellspacing="0"><tr><td class="" style="vertical-align:top;width:570px;" > <![endif]-->
+<div class="mj-column-px-570 outlook-group-fix" style="font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;">
+  <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%">
+    <tbody>
+      <tr>
+        <td style="background-color:#001A6F;">
+          <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%">
+            <tbody>
+              <tr>
+                <td style="vertical-align:top;" valign="top">
+                  <table align="center" border="0" cellpadding="0" cellspacing="0" class="mj-column-px-68" role="presentation" width="48">
+                    <tbody>
+                      <tr>
+                        <td><img alt="EDF" contentid="44fd5397-18b5d123e39-0310566f5c908adfce8bff30120fa182" height="auto" name="images_triangle_droite.png" spname="images_triangle_droite.png" src="images/info.png" style="border:0;display:block;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;" width="68" xt="SPIMAGE" />
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </td>
+                <td style="vertical-align:top;width:100%;" valign="top">
+                  <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%">
+                    <tbody>
+                      <tr>
+                        <td align="left" style="font-size:0px;padding:26px 14px 0px 14px;word-break:break-word;">
+                          <div style="font-family:Arial,Helvetica,Sans-serif;font-size:21px;line-height:24px;text-align:center;color:#ffffff;font-weight:bold;">Un conseiller EDF est &agrave; votre &eacute;coute&nbsp;au&nbsp;:
+                          </div>
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </td>
+                <td style="vertical-align:top;" valign="top">
+                  <table align="center" border="0" cellpadding="0" cellspacing="0" class="mj-column-px-68" role="presentation" width="48">
+                    <tbody>
+                      <tr>
+                        <td style="background-color:#ffffff;"><img alt="EDF" contentid="44fd5397-18b5d123e61-0310566f5c908adfce8bff30120fa182" height="auto" name="images_triangle.png" spname="images_triangle.png" src="images/fleche.png" style="border:0;display:block;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;" width="68" xt="SPIMAGE" />
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+          <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%">
+            <tbody>
+              <tr>
+                <td style="padding:10px 20px 26px 20px;">
+                  <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="" width="100%">
+                    <tbody>
+                      <tr>
+                        <td align="left" style="font-size:0px;padding:0px 0 0 0;word-break:break-word;">
+                        </td>
+                      </tr>
+                      <tr>
+                        <td align="left" style="font-size:0px;padding:10px 0 0 0;word-break:break-word;">
+                          <div style="font-family:Arial,Helvetica,Sans-serif;font-size:30px;line-height:34px;text-align:center;color:#ffffff;font-weight:bold;"><a class="arial" href="tel:0970823464" name="tel_0970823464" style="color:#ffffff;text-decoration:none;" target="_blank" xt="SPCLICK">09 70 82 34 64</a>
+                          </div>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td align="left" style="font-size:0px;padding:10px 0 0 0;word-break:break-word;">
+                          <div style="font-family:Arial,Helvetica,Sans-serif;font-size:12px;line-height:15px;text-align:center;color:#ffffff;">Prix d&rsquo;un appel local, service gratuit
+                            <br />
+                            Du lundi au vendredi de 9h &agrave; 19h et le samedi de 9h &agrave; 14h
+                          </div>
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<br>
+<br>
+<!--[if mso | IE]></td></tr></table> <![endif]--></td>
+                           
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <!--[if mso | IE]></td></tr></table> <![endif]-->
+
+                
+               
+                
+            <!--[if mso | IE]><table align="center" border="0" cellpadding="0" cellspacing="0" class="" style="width:640px;" width="640" ><tr><td style="line-height:0px;font-size:0px;mso-line-height-rule:exactly;"> <![endif]-->
+            <div style="margin:0px auto;max-width:640px;background:#ffffff;background-color:#ffffff;">
+                <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width:100%;background:#ffffff;background-color:#ffffff;">
+                    <tr>
+                        <td style="direction:ltr;font-size:0px;padding:0px 20px;text-align:center;"><!--[if mso | IE]><table role="presentation" border="0" cellpadding="0" cellspacing="0"><tr><td class="" style="vertical-align:top;width:580px;" > <![endif]-->
+<div class="mj-column-px-580 outlook-group-fix" style="font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;">
+
+
+<table border="0" cellpadding="0" cellspacing="0" role="presentation" style="" width="100%">
+   <tbody>
+      <tr><!--[if mso | IE]></td></tr></table> <![endif]-->
+         <td align="left" style="font-size:0px;padding:20px 0 0 0;word-break:break-word;"><div style="font-family:Arial,Helvetica,Sans-serif;font-size:15px;line-height:18px;text-align:left;color:#000000;">&Agrave; tr&egrave;s bient&ocirc;t,<br />
+Votre conseiller EDF<br />
+&nbsp;
+</div>
+</td>
+      </tr>
+   </tbody>
+</table>
+</div>
+<!--[if mso | IE]></td></tr></table> <![endif]--></td>
+                    </tr>
+                </table>
+            </div>
+            <!--[if mso | IE]></td></tr></table><![endif]--><!--[if mso | IE]><table align="center" border="0" cellpadding="0" cellspacing="0" class="" style="width:640px;" width="640" ><tr><td style="line-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
+            
+            <div style="Margin:0px auto;max-width:640px;background:#ffffff;background-color:#ffffff;">
+                <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width:100%;background:#ffffff;background-color:#ffffff;">
+                    <tr>
+                        <td style="direction:ltr;font-size:0px;vertical-align:top;">
+                            <!--[if mso | IE]><table role="presentation" border="0" cellpadding="0" cellspacing="0"><tr><td class="" style="vertical-align:top;width:640px;" ><![endif]-->
+                            <div class="outlook-group-fix" style="font-size:13px;direction:ltr;display:inline-block;vertical-align:top;width:100%;">
+                                <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="vertical-align:top;" width="100%">
+                                    <tr>
+                                        <td>
+                                            <div>
+                                                <#include "cms://contentlibrary/commun/footer/footer_citya.htm">
+                                            </div>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </div>
+                            <!--[if mso | IE]></td></tr></table><![endif]-->
+                        </td>
+                    </tr>
+                </table>
+            </div>
+            <!--[if mso | IE]></td></tr></table><![endif]-->
+        </div>
+    <!--[if mso | IE]> </td> </tr> </table> <![endif]--><!--[if mso | IE]> </td> </tr> </table> <![endif]-->
+    </body>
+</html>
